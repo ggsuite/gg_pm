@@ -12,7 +12,7 @@
   unberührt; `gg do maintain --upgrade-deps --major` zieht sie hoch
 - Note: akzeptiert am 2026-11-14. `gg do push` zieht gar nichts mehr hoch,
   auch keine Minor- und Patch-Versionen, siehe
-  [maintain-001](../concepts/decisions/maintain-001.md)
+  [maintain-001](../decisions/maintain-001.md)
 
 ## req-maintain-ngt: Ein nächtlicher Build hält den Ocean aktuell
 
@@ -28,9 +28,9 @@
   ein Repo, hält der Build an und sagt dem Entwickler, welches Repo
   gebrochen ist und warum
 - Note: akzeptiert am 2026-11-14, siehe
-  [maintain-001](../concepts/decisions/maintain-001.md); Merge statt
+  [maintain-001](../decisions/maintain-001.md); Merge statt
   Veröffentlichung akzeptiert am 2026-11-15, siehe
-  [maintain-002](../concepts/decisions/maintain-002.md)
+  [maintain-002](../decisions/maintain-002.md)
 
 ## req-maintain-dna: Ein nächtlicher Wartungslauf hält die DNA aktuell
 

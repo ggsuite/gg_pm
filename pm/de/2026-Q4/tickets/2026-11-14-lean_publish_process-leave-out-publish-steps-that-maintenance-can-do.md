@@ -28,10 +28,10 @@ dem Merge von `speed_up_gg`.
   aktuell
 
 Was ein Publish und die Wartung heute tun, steht in den Themen
-[publish](../concepts/topics/publish.md) und
-[maintain](../concepts/topics/maintain.md). Die Entscheidungen, auf denen
-der Plan beruht: [publish-001](../concepts/decisions/publish-001.md) und
-[maintain-001](../concepts/decisions/maintain-001.md).
+[publish](../topics/publish.md) und
+[maintain](../topics/maintain.md). Die Entscheidungen, auf denen
+der Plan beruht: [publish-001](../decisions/publish-001.md) und
+[maintain-001](../decisions/maintain-001.md).
 
 ## Betroffene Repos
 

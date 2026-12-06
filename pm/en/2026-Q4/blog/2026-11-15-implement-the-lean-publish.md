@@ -55,10 +55,10 @@ found in the LICENSE file in the root of this package.
 - pana grants its points for up-to-date dependencies for 30 days after a
   new major version — a publish without upgrade passes it while the
   nightly build runs
-- The decisions [publish-001](../concepts/decisions/publish-001.md) and
-  [maintain-001](../concepts/decisions/maintain-001.md) name their open
-  work anew, the topics [publish](../concepts/topics/publish.md) and
-  [maintain](../concepts/topics/maintain.md) say what changed
+- The decisions [publish-001](../decisions/publish-001.md) and
+  [maintain-001](../decisions/maintain-001.md) name their open
+  work anew, the topics [publish](../topics/publish.md) and
+  [maintain](../topics/maintain.md) say what changed
 - The content of this repo now says `gg_pm` instead of `gg-pm`, as the
   repository on GitHub
 

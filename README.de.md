@@ -48,7 +48,7 @@ Ein Ticket beginnt mit einer Plandatei in
 [tickets](pm/de/2026-Q4/tickets). Der Plan nennt das Ziel, dem es dient,
 die Anforderungen, die es erfüllt, und die Repos, die es ändert.
 Entscheidungen unterwegs landen in
-[concepts/decisions](pm/de/2026-Q4/concepts/decisions).
+[decisions](pm/de/2026-Q4/decisions).
 
 ## Einschränkungen
 
@@ -60,21 +60,21 @@ Entscheidungen unterwegs landen in
 
 ## Dokumentation
 
-| Ordner                                                  | Inhalt                                |
-| ------------------------------------------------------- | ------------------------------------- |
-| [goals](pm/de/2026-Q4/goals)                           | Was das Projekt erreichen soll        |
-| [requirements](pm/de/2026-Q4/requirements)             | Was das Produkt können oder sein muss |
-| [concepts/topics](pm/de/2026-Q4/concepts/topics)       | Produktthemen und Belege              |
-| [concepts/decisions](pm/de/2026-Q4/concepts/decisions) | Entscheidungen, siehe Index           |
-| [concepts/ux](pm/de/2026-Q4/concepts/ux)               | Oberfläche und Abläufe                |
-| [architecture](pm/de/2026-Q4/architecture)             | Zielbild des Systems                  |
-| [tickets](pm/de/2026-Q4/tickets)                       | Eine Plandatei pro Ticket             |
-| [bugs](pm/de/2026-Q4/bugs)                             | Eine Datei pro Bug                    |
-| [team](pm/de/2026-Q4/team)                             | Personen, ihre Bereiche und Rollen    |
-| [reports](pm/de/2026-Q4/reports)                       | Ein Bericht pro Person und Quartal    |
-| [exports](pm/en/2026-Q4/exports)                          | Ticket-Exporte für Jira               |
-| [blog](pm/de/2026-Q4/blog)                             | Ein Post pro fertigem Ticket          |
-| [guides](doc/en/guides)                                    | Wie in diesem Repo gearbeitet wird    |
+| Ordner                                     | Inhalt                                |
+| ------------------------------------------ | ------------------------------------- |
+| [goals](pm/de/2026-Q4/goals)               | Was das Projekt erreichen soll        |
+| [requirements](pm/de/2026-Q4/requirements) | Was das Produkt können oder sein muss |
+| [topics](pm/de/2026-Q4/topics)             | Produktthemen und Belege              |
+| [decisions](pm/de/2026-Q4/decisions)       | Entscheidungen, siehe Index           |
+| [ux](pm/de/2026-Q4/ux)                     | Oberfläche und Abläufe                |
+| [architecture](pm/de/2026-Q4/architecture) | Zielbild des Systems                  |
+| [tickets](pm/de/2026-Q4/tickets)           | Eine Plandatei pro Ticket             |
+| [bugs](pm/de/2026-Q4/bugs)                 | Eine Datei pro Bug                    |
+| [team](pm/de/2026-Q4/team)                 | Personen, ihre Bereiche und Rollen    |
+| [reports](pm/de/2026-Q4/reports)           | Ein Bericht pro Person und Quartal    |
+| [exports](pm/en/2026-Q4/exports)           | Ticket-Exporte für Jira               |
+| [blog](pm/de/2026-Q4/blog)                 | Ein Post pro fertigem Ticket          |
+| [guides](doc/en/guides)                    | Wie in diesem Repo gearbeitet wird    |
 
 ## Funktionsweise
 

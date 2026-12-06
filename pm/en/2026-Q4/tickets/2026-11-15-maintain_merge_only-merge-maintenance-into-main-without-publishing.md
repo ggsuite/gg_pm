@@ -7,7 +7,7 @@ Planned and implemented on 2026-11-15 in the ticket `maintain_merge_only`.
 `gg do maintain`, the nightly build included, merges each changed repo
 into main and releases nothing. Everything that is published anywhere goes
 through a normal ticket and its review. See
-[maintain-002](../concepts/decisions/maintain-002.md).
+[maintain-002](../decisions/maintain-002.md).
 
 It serves the goal
 [publish a ticket in minutes](../goals/publish-a-ticket-in-minutes.md).

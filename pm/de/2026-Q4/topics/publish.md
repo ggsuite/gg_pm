@@ -2,7 +2,7 @@
 
 Was `gg do publish` für ein Ticket tut und was darüber bekannt ist. Die
 Belege hinter den Anforderungen des Bereichs
-[publish](../../requirements/publish.md).
+[publish](../requirements/publish.md).
 
 ## Was ein Publish heute tut
 

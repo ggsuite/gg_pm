@@ -19,7 +19,7 @@ found in the LICENSE file in the root of this package.
 
 ## Strategy
 
-- Decision [maintain-002](../concepts/decisions/maintain-002.md), accepted
+- Decision [maintain-002](../decisions/maintain-002.md), accepted
   on 2026-11-15, replaces the publishing part of maintain-001
 - The nightly build stays: a computer of its own, no review, a stop when a
   major version breaks a repo

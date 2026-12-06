@@ -2,7 +2,7 @@
 
 Wie die Abhängigkeiten der Repos eines Oceans aktuell gehalten werden und
 was darüber bekannt ist. Die Belege hinter den Anforderungen des Bereichs
-[maintain](../../requirements/maintain.md).
+[maintain](../requirements/maintain.md).
 
 ## Was es heute gibt
 

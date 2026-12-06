@@ -12,7 +12,7 @@
   `gg do maintain --upgrade-deps --major` raises it
 - Note: accepted on 2026-11-14. `gg do push` upgrades nothing at all any
   more, no minor and patch versions either, see
-  [maintain-001](../concepts/decisions/maintain-001.md)
+  [maintain-001](../decisions/maintain-001.md)
 
 ## req-maintain-ngt: A nightly build keeps the ocean current
 
@@ -26,9 +26,9 @@
   raised repo carries the raise, and no version was released; when a major version breaks a repo, the build stops
   and tells the developer which repo broke and why
 - Note: accepted on 2026-11-14, see
-  [maintain-001](../concepts/decisions/maintain-001.md); merge instead of
+  [maintain-001](../decisions/maintain-001.md); merge instead of
   publish accepted on 2026-11-15, see
-  [maintain-002](../concepts/decisions/maintain-002.md)
+  [maintain-002](../decisions/maintain-002.md)
 
 ## req-maintain-dna: A nightly maintenance run keeps the DNA current
 

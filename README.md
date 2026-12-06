@@ -47,7 +47,7 @@ lists them and says which one comes next.
 A ticket starts with a plan file in [tickets](pm/en/2026-Q4/tickets). The
 plan names the goal it serves, the requirements it fulfils and the repos
 it changes. Decisions made on the way land in
-[concepts/decisions](pm/en/2026-Q4/concepts/decisions).
+[decisions](pm/en/2026-Q4/decisions).
 
 ## Limitations
 
@@ -58,21 +58,21 @@ it changes. Decisions made on the way land in
 
 ## Documentation
 
-| Folder                                               | Content                         |
-| ---------------------------------------------------- | ------------------------------- |
-| [goals](pm/en/2026-Q4/goals)                           | What the project should achieve |
-| [requirements](pm/en/2026-Q4/requirements)             | What the product must do or be  |
-| [concepts/topics](pm/en/2026-Q4/concepts/topics)       | Product topics and evidence     |
-| [concepts/decisions](pm/en/2026-Q4/concepts/decisions) | Decisions, see the index        |
-| [concepts/ux](pm/en/2026-Q4/concepts/ux)               | Surface and flows               |
-| [architecture](pm/en/2026-Q4/architecture)             | Target picture of the system    |
-| [tickets](pm/en/2026-Q4/tickets)                       | One plan file per ticket        |
-| [bugs](pm/en/2026-Q4/bugs)                             | One file per bug                |
-| [team](pm/en/2026-Q4/team)                             | People, their areas and roles   |
-| [reports](pm/en/2026-Q4/reports)                       | One report per person, quarter  |
-| [exports](pm/en/2026-Q4/exports)                       | Ticket exports for Jira         |
-| [blog](pm/en/2026-Q4/blog)                             | One post per finished ticket    |
-| [guides](doc/en/guides)                                 | How to work in this repo        |
+| Folder                                     | Content                         |
+| ------------------------------------------ | ------------------------------- |
+| [goals](pm/en/2026-Q4/goals)               | What the project should achieve |
+| [requirements](pm/en/2026-Q4/requirements) | What the product must do or be  |
+| [topics](pm/en/2026-Q4/topics)             | Product topics and evidence     |
+| [decisions](pm/en/2026-Q4/decisions)       | Decisions, see the index        |
+| [ux](pm/en/2026-Q4/ux)                     | Surface and flows               |
+| [architecture](pm/en/2026-Q4/architecture) | Target picture of the system    |
+| [tickets](pm/en/2026-Q4/tickets)           | One plan file per ticket        |
+| [bugs](pm/en/2026-Q4/bugs)                 | One file per bug                |
+| [team](pm/en/2026-Q4/team)                 | People, their areas and roles   |
+| [reports](pm/en/2026-Q4/reports)           | One report per person, quarter  |
+| [exports](pm/en/2026-Q4/exports)           | Ticket exports for Jira         |
+| [blog](pm/en/2026-Q4/blog)                 | One post per finished ticket    |
+| [guides](doc/en/guides)                    | How to work in this repo        |
 
 ## How it works
 

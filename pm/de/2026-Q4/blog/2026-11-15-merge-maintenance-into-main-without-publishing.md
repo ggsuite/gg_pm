@@ -19,7 +19,7 @@ found in the LICENSE file in the root of this package.
 
 ## Strategie
 
-- Die Entscheidung [maintain-002](../concepts/decisions/maintain-002.md),
+- Die Entscheidung [maintain-002](../decisions/maintain-002.md),
   akzeptiert am 2026-11-15, ersetzt den Veröffentlichungs-Teil von
   maintain-001
 - Der nächtliche Build bleibt: ein eigener Rechner, kein Review, Halt, wenn
