@@ -58,13 +58,13 @@ found in the LICENSE file in the root of this package.
   [maintain](../requirements/maintain.md)
 - A publish changes only the versions of the dependencies the ticket
   published, resolves with get or install, and analyzes instead of
-  testing — [publish-001](../concepts/decisions/publish-001.md)
+  testing — [publish-001](../decisions/publish-001.md)
 - It still writes the hash of the checks, so the quick check on GitHub
   passes
 - `gg do push` upgrades nothing any more
 - A nightly build on a computer of its own raises all dependencies,
   publishes without a review and stops when a major version breaks a
-  repo — [maintain-001](../concepts/decisions/maintain-001.md)
+  repo — [maintain-001](../decisions/maintain-001.md)
 - The steps and the affected repos are in the
   [ticket plan](../tickets/2026-11-14-lean_publish_process-leave-out-publish-steps-that-maintenance-can-do.md)
 

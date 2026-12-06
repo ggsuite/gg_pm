@@ -26,10 +26,10 @@ Implemented by the ticket `lean_publish` (started 2026-11-15), after
   current
 
 What a publish and the maintenance do today is in the topics
-[publish](../concepts/topics/publish.md) and
-[maintain](../concepts/topics/maintain.md). The decisions the plan rests
-on: [publish-001](../concepts/decisions/publish-001.md) and
-[maintain-001](../concepts/decisions/maintain-001.md).
+[publish](../topics/publish.md) and
+[maintain](../topics/maintain.md). The decisions the plan rests
+on: [publish-001](../decisions/publish-001.md) and
+[maintain-001](../decisions/maintain-001.md).
 
 ## Affected repos
 

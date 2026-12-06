@@ -61,14 +61,14 @@ found in the LICENSE file in the root of this package.
   [maintain](../requirements/maintain.md)
 - Ein Publish ändert nur die Versionen der Abhängigkeiten, die das Ticket
   veröffentlicht hat, löst mit get oder install auf und analysiert statt
-  zu testen — [publish-001](../concepts/decisions/publish-001.md)
+  zu testen — [publish-001](../decisions/publish-001.md)
 - Den Hash der Prüfungen schreibt er trotzdem, damit der Quick Check auf
   GitHub besteht
 - `gg do push` zieht nichts mehr hoch
 - Ein nächtlicher Build auf einem eigenen Rechner zieht alle
   Abhängigkeiten hoch, veröffentlicht ohne Review und hält an, wenn eine
   Major-Version ein Repo bricht —
-  [maintain-001](../concepts/decisions/maintain-001.md)
+  [maintain-001](../decisions/maintain-001.md)
 - Die Schritte und die betroffenen Repos stehen im
   [Ticketplan](../tickets/2026-11-14-lean_publish_process-leave-out-publish-steps-that-maintenance-can-do.md)
 

@@ -35,4 +35,4 @@
   `dart analyze` aus und keine Tests; der Quick Check auf GitHub besteht
   auf dem Commit, den der Publish macht
 - Note: akzeptiert am 2026-11-14, siehe
-  [publish-001](../concepts/decisions/publish-001.md)
+  [publish-001](../decisions/publish-001.md)

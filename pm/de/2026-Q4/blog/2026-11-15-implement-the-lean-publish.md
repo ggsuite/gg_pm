@@ -58,10 +58,10 @@ found in the LICENSE file in the root of this package.
 - pana vergibt die Punkte für aktuelle Abhängigkeiten noch 30 Tage nach
   einer neuen Major-Version — ein Publish ohne Upgrade besteht, solange der
   nächtliche Build läuft
-- Die Entscheidungen [publish-001](../concepts/decisions/publish-001.md)
-  und [maintain-001](../concepts/decisions/maintain-001.md) nennen ihre
-  offene Arbeit neu, die Themen [publish](../concepts/topics/publish.md)
-  und [maintain](../concepts/topics/maintain.md) sagen, was sich geändert
+- Die Entscheidungen [publish-001](../decisions/publish-001.md)
+  und [maintain-001](../decisions/maintain-001.md) nennen ihre
+  offene Arbeit neu, die Themen [publish](../topics/publish.md)
+  und [maintain](../topics/maintain.md) sagen, was sich geändert
   hat
 - Der Inhalt dieses Repos sagt jetzt `gg_pm` statt `gg-pm`, wie das
   Repository auf GitHub

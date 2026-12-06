@@ -2,7 +2,7 @@
 
 How the dependencies of the repos of an ocean are kept current, and what
 is known about it. The evidence behind the requirements of the area
-[maintain](../../requirements/maintain.md).
+[maintain](../requirements/maintain.md).
 
 ## What exists today
 

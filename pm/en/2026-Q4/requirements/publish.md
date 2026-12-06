@@ -34,4 +34,4 @@
   and no tests; the quick check on GitHub passes on the commit the
   publish makes
 - Note: accepted on 2026-11-14, see
-  [publish-001](../concepts/decisions/publish-001.md)
+  [publish-001](../decisions/publish-001.md)

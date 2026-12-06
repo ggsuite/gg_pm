@@ -2,7 +2,7 @@
 
 What `gg do publish` does for a ticket, and what is known about it. The
 evidence behind the requirements of the area
-[publish](../../requirements/publish.md).
+[publish](../requirements/publish.md).
 
 ## What a publish does today
 
